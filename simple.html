@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfel - Dosturchi</title>
+    <link rel="stylesheet" href="simple.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar">
+        <div class="logo">Dosturchi</div>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active">Bosh sahifa</a></li>
+            <li><a href="#about" class="nav-link">Men haqimda</a></li>
+            <li><a href="#projects" class="nav-link">Loyihalar</a></li>
+            <li><a href="#contact" class="nav-link">Aloqa</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Main -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="container">
+                <div class="hero">
+                    <h1>Salom, men <span class="accent">Dosturchi</span></h1>
+                    <p>Full-Stack Developer</p>
+                    <div class="buttons">
+                        <a href="#projects" class="btn primary">Ishlarimni ko'ring</a>
+                        <a href="#contact" class="btn secondary">Bog'lanish</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2>Men haqimda</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Men IT sohasida 3+ yillik tajribaga ega dasturchi. Zamonaviy web texnologiyalar bilan ishlashni yaxshi bilaman.</p>
+                    </div>
+                    <div class="skills">
+                        <div class="skill">
+                            <span>React</span>
+                            <div class="skill-bar">
+                                <div class="progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <span>Node.js</span>
+                            <div class="skill-bar">
+                                <div class="progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <span>JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2>Loyihalar</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="project-info">
+                            <h3>E-commerce</h3>
+                            <p>Online do'kon React bilan yaratilgan</p>
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <div class="project-info">
+                            <h3>Task Manager</h3>
+                            <p>Vazifalar boshqarish ilovasi</p>
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-blog"></i>
+                        </div>
+                        <div class="project-info">
+                            <h3>Blog Platform</h3>
+                            <p>Blog yozish platformasi</p>
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>Bog'lanish</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>developer@example.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+998 90 123 45 67</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Toshkent, O'zbekiston</span>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <input type="text" placeholder="Ismingiz" required>
+                        <input type="email" placeholder="Email" required>
+                        <textarea placeholder="Xabaringiz" required></textarea>
+                        <button type="submit" class="btn primary">Yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="simple.js"></script>
+</body>
+</html>

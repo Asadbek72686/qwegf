@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Portfolio - Dosturchi</title>
+    <link rel="stylesheet" href="style_creative.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cursor follower -->
+    <div class="cursor-follower"></div>
+    
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="glitch-text" data-text="LOADING">LOADING</div>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-bracket">[</span>
+            <span class="logo-text">DEV</span>
+            <span class="logo-bracket">]</span>
+        </div>
+        
+        <nav class="nav">
+            <a href="#home" class="nav-link active" data-section="home">
+                <span class="nav-number">01</span>
+                <span class="nav-text">Bosh Sahifa</span>
+            </a>
+            <a href="#about" class="nav-link" data-section="about">
+                <span class="nav-number">02</span>
+                <span class="nav-text">Men Haqimda</span>
+            </a>
+            <a href="#skills" class="nav-link" data-section="skills">
+                <span class="nav-number">03</span>
+                <span class="nav-text">Ko'nikmalar</span>
+            </a>
+            <a href="#projects" class="nav-link" data-section="projects">
+                <span class="nav-number">04</span>
+                <span class="nav-text">Loyihalar</span>
+            </a>
+            <a href="#contact" class="nav-link" data-section="contact">
+                <span class="nav-number">05</span>
+                <span class="nav-text">Aloqa</span>
+            </a>
+        </nav>
+
+        <div class="theme-toggle">
+            <i class="fas fa-sun"></i>
+            <i class="fas fa-moon"></i>
+        </div>
+
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Home Section -->
+        <section id="home" class="section home-section active">
+            <div class="particles-bg"></div>
+            
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-greeting">
+                        <span class="greeting-text">Salom, men</span>
+                        <div class="waving-hand">👋</div>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="title-line">
+                            <span class="highlight-text">DOSTURCHI</span>
+                        </span>
+                        <span class="title-line">
+                            <span class="gradient-text">CREATIVE</span>
+                        </span>
+                        <span class="title-line">
+                            <span class="typewriter">DEVELOPER</span>
+                        </span>
+                    </h1>
+                    
+                    <p class="hero-description">
+                        Men innovatsion web yechimlar yaratadigan Full-Stack dasturchiman. 
+                        Har bir loyihani san'at asari sifatida qabul qilaman va texnologiya 
+                        bilan ijodkorlikni birlashtiraman.
+                    </p>
+                    
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" data-section="projects">
+                            <span class="btn-text">Ishlarimni Ko'ring</span>
+                            <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+                        </button>
+                        <button class="btn btn-secondary" data-section="contact">
+                            <span class="btn-text">Bog'lanish</span>
+                            <span class="btn-icon"><i class="fas fa-envelope"></i></span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <div class="terminal-buttons">
+                                <span class="btn-close"></span>
+                                <span class="btn-minimize"></span>
+                                <span class="btn-maximize"></span>
+                            </div>
+                            <div class="terminal-title">~/developer</div>
+                        </div>
+                        <div class="terminal-content">
+                            <div class="code-animation">
+                                <div class="code-line">
+                                    <span class="prompt">$</span>
+                                    <span class="command" data-text="whoami">whoami</span>
+                                </div>
+                                <div class="code-line output">
+                                    <span class="result">creative_developer</span>
+                                </div>
+                                <div class="code-line">
+                                    <span class="prompt">$</span>
+                                    <span class="command" data-text="cat skills.json">cat skills.json</span>
+                                </div>
+                                <div class="code-line output">
+                                    <span class="json">
+                                        {<br>
+                                        &nbsp;&nbsp;"frontend": ["React", "Vue", "TypeScript"],<br>
+                                        &nbsp;&nbsp;"backend": ["Node.js", "Python", "Go"],<br>
+                                        &nbsp;&nbsp;"passion": "∞"<br>
+                                        }
+                                    </span>
+                                </div>
+                                <div class="code-line">
+                                    <span class="prompt">$</span>
+                                    <span class="cursor"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll indicator -->
+            <div class="scroll-indicator">
+                <span class="scroll-text">Pastga aylantiring</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Men Haqimda</h2>
+                <div class="section-subtitle">
+                    Mening hikoyam va texnologiyaga bo'lgan muhabbatim
+                </div>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="story-card">
+                        <div class="card-header">
+                            <i class="fas fa-user-astronaut card-icon"></i>
+                            <h3>Mening Hikoyam</h3>
+                        </div>
+                        <p>
+                            IT sohasida 5+ yil davomida faoliyat yuritmoqdaman. Dasturlashni 
+                            o'rganishni 2019-yilda boshladim va hozirgi kunga qadar turli 
+                            loyihalarda ishladim. Har doim yangi texnologiyalarni o'rganishga 
+                            intilaman va o'z bilimlarimni boshqalar bilan bo'lishishni yaxshi ko'raman.
+                        </p>
+                        
+                        <div class="experience-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-year">2019</div>
+                                <div class="timeline-content">
+                                    <h4>Dasturlashni boshlash</h4>
+                                    <p>HTML, CSS, JavaScript o'rganish</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2020</div>
+                                <div class="timeline-content">
+                                    <h4>Frontend Development</h4>
+                                    <p>React va Vue.js bilan loyihalar</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2021</div>
+                                <div class="timeline-content">
+                                    <h4>Full-Stack Developer</h4>
+                                    <p>Backend va ma'lumotlar bazasi</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2024</div>
+                                <div class="timeline-content">
+                                    <h4>Senior Developer</h4>
+                                    <p>Jamoa rahbarligi va mentorlik</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="75">0</div>
+                            <div class="stat-label">Loyihalar</div>
+                            <div class="stat-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="50">0</div>
+                            <div class="stat-label">Mijozlar</div>
+                            <div class="stat-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="5">0</div>
+                            <div class="stat-label">Yil Tajriba</div>
+                            <div class="stat-icon">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-count="20">0</div>
+                            <div class="stat-label">Texnologiyalar</div>
+                            <div class="stat-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Ko'nikmalar</h2>
+                <div class="section-subtitle">
+                    Men bilan ishlagan texnologiyalar va vositalar
+                </div>
+            </div>
+
+            <div class="skills-content">
+                <div class="skills-categories">
+                    <div class="skill-category active" data-category="frontend">
+                        <i class="fas fa-desktop"></i>
+                        <span>Frontend</span>
+                    </div>
+                    <div class="skill-category" data-category="backend">
+                        <i class="fas fa-server"></i>
+                        <span>Backend</span>
+                    </div>
+                    <div class="skill-category" data-category="database">
+                        <i class="fas fa-database"></i>
+                        <span>Database</span>
+                    </div>
+                    <div class="skill-category" data-category="tools">
+                        <i class="fas fa-tools"></i>
+                        <span>Tools</span>
+                    </div>
+                </div>
+
+                <div class="skills-display">
+                    <div class="skills-group active" data-group="frontend">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-react skill-icon"></i>
+                                <div class="skill-details">
+                                    <h4>React</h4>
+                                    <p>Component-based UI development</p>
+                                </div>
+                            </div>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 95%"></div>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-vuejs skill-icon"></i>
+                                <div class="skill-details">
+                                    <h4>Vue.js</h4>
+                                    <p>Progressive framework for building UIs</p>
+                                </div>
+                            </div>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 90%"></div>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-js-square skill-icon"></i>
+                                <div class="skill-details">
+                                    <h4>TypeScript</h4>
+                                    <p>Strongly typed programming language</p>
+                                </div>
+                            </div>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 88%"></div>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-html5 skill-icon"></i>
+                                <div class="skill-details">
+                                    <h4>HTML5 & CSS3</h4>
+                                    <p>Modern web markup and styling</p>
+                                </div>
+                            </div>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 98%"></div>
+                                <span class="skill-percentage">98%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-group" data-group="backend">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-node-js skill-icon"></i>
+                                <div class="skill-details">
+                                    <h4>Node.js</h4>
+                                    <p>JavaScript runtime for server-side development</p>
+                                </div>
+                            </div>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 92%"></div>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-python skill-icon"></i>
+                                <div class="skill-details">
+                                    <h4>Python</h4>
+                                    <p>High-level programming language</p>
+                                </div>
+                            </div>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 85%"></div>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-code skill-icon"></i>
+                                <div class="skill-details">
+                                    <h4>Express.js</h4>
+                                    <p>Fast, unopinionated web framework</p>
+                                </div>
+                            </div>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 90%"></div>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-group" data-group="database">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-leaf skill-icon"></i>
+                                <div class="skill-details">
+                                    <h4>MongoDB</h4>
+                                    <p>Document-oriented NoSQL database</p>
+                                </div>
+                            </div>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 87%"></div>
+                                <span class="skill-percentage">87%</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-database skill-icon"></i>
+                                <div class="skill-details">
+                                    <h4>PostgreSQL</h4>
+                                    <p>Advanced open-source relational database</p>
+                                </div>
+                            </div>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 82%"></div>
+                                <span class="skill-percentage">82%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-group" data-group="tools">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-git-alt skill-icon"></i>
+                                <div class="skill-details">
+                                    <h4>Git & GitHub</h4>
+                                    <p>Version control and collaboration</p>
+                                </div>
+                            </div>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 95%"></div>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-docker skill-icon"></i>
+                                <div class="skill-details">
+                                    <h4>Docker</h4>
+                                    <p>Containerization platform</p>
+                                </div>
+                            </div>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="--level: 78%"></div>
+                                <span class="skill-percentage">78%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Loyihalar</h2>
+                <div class="section-subtitle">
+                    Mening so'nggi ishlarim va yaratgan mahsulotlarim
+                </div>
+            </div>
+
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">Hammasi</button>
+                <button class="filter-btn" data-filter="web">Web App</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="design">UI/UX</button>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="#" class="project-btn">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-btn">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-mockup">
+                            <i class="fas fa-shopping-cart project-icon"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">E-Commerce</div>
+                        <h3 class="project-title">Modern Online Store</h3>
+                        <p class="project-description">
+                            Zamonaviy e-commerce platformasi React va Node.js yordamida yaratilgan. 
+                            To'liq responsive dizayn va admin paneli.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="#" class="project-btn">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-btn">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-mockup">
+                            <i class="fas fa-tasks project-icon"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Productivity</div>
+                        <h3 class="project-title">Task Manager Pro</h3>
+                        <p class="project-description">
+                            Cross-platform mobil ilova vazifalarni boshqarish uchun. 
+                            Offline rejimi va real-time sinxronizatsiya.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Redux</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="#" class="project-btn">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-btn">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-mockup">
+                            <i class="fas fa-chart-line project-icon"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Analytics</div>
+                        <h3 class="project-title">Data Dashboard</h3>
+                        <p class="project-description">
+                            Interaktiv ma'lumotlar tahlili dashbordi Vue.js bilan yaratilgan. 
+                            Real-time grafiklar va hisobotlar.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">D3.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="design">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="#" class="project-btn">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-btn">
+                                    <i class="fab fa-figma"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-mockup">
+                            <i class="fas fa-palette project-icon"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">UI/UX Design</div>
+                        <h3 class="project-title">Brand Identity System</h3>
+                        <p class="project-description">
+                            To'liq brand identity tizimi logo, ranglar palitasi va 
+                            dizayn komponentlari bilan yaratilgan.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Figma</span>
+                            <span class="tech-tag">Illustrator</span>
+                            <span class="tech-tag">Photoshop</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2 class="section-title">Bog'lanish</h2>
+                <div class="section-subtitle">
+                    Keling, birgalikda ajoyib narsalar yarataylik
+                </div>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-text">
+                        <h3>Loyihangiz haqida gaplashaylik</h3>
+                        <p>
+                            Yangi loyiha yoki hamkorlik bo'yicha takliflaringiz bormi? 
+                            Men har doim qiziqarli loyihalarda ishtirok etishga tayyorman. 
+                            Keling, birga ajoyib narsalar yarataylik!
+                        </p>
+                    </div>
+
+                    <div class="contact-methods">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <a href="mailto:developer@example.com">developer@example.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Telefon</h4>
+                                <a href="tel:+998901234567">+998 90 123 45 67</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Joylashuv</h4>
+                                <span>Toshkent, O'zbekiston</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                            <span>Telegram</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Ismingiz</label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="form-line"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="form-line"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Mavzu</label>
+                        <input type="text" id="subject" name="subject" required>
+                        <span class="form-line"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Xabaringiz</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <span class="form-line"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        <span class="btn-text">Xabar Yuborish</span>
+                        <span class="btn-icon"><i class="fas fa-paper-plane"></i></span>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Creative Developer. Barcha huquqlar himoyalangan.</p>
+            <p>❤️ bilan O'zbekistonda yaratildi</p>
+        </div>
+    </footer>
+
+    <script src="script_creative.js"></script>
+</body>
+</html>

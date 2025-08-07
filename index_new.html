@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Portfelim - IT Mutaxassis</title>
+    <link rel="stylesheet" href="style_new.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Side Navigation -->
+    <nav class="sidenav">
+        <div class="nav-logo">
+            <div class="logo-circle">
+                <i class="fas fa-code"></i>
+            </div>
+            <span class="logo-text">DevPortfolio</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link active" data-section="home">
+                <i class="fas fa-home"></i>
+                <span>Bosh sahifa</span>
+            </a></li>
+            <li><a href="#about" class="nav-link" data-section="about">
+                <i class="fas fa-user"></i>
+                <span>Men haqimda</span>
+            </a></li>
+            <li><a href="#services" class="nav-link" data-section="services">
+                <i class="fas fa-briefcase"></i>
+                <span>Xizmatlar</span>
+            </a></li>
+            <li><a href="#portfolio" class="nav-link" data-section="portfolio">
+                <i class="fas fa-folder-open"></i>
+                <span>Portfel</span>
+            </a></li>
+            <li><a href="#contact" class="nav-link" data-section="contact">
+                <i class="fas fa-envelope"></i>
+                <span>Aloqa</span>
+            </a></li>
+        </ul>
+        <div class="nav-footer">
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="greeting">Salom, men</span>
+                        <span class="name">Dosturchi</span>
+                        <span class="profession">Full-Stack Developer</span>
+                    </h1>
+                    <p class="hero-description">
+                        Zamonaviy veb-texnologiyalar yordamida innovatsion yechimlar yarataman. 
+                        Frontend va Backend development sohasida keng tajribaga egaman.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" data-target="portfolio">
+                            <i class="fas fa-rocket"></i>
+                            Ishlarimni ko'ring
+                        </button>
+                        <button class="btn btn-secondary" data-target="contact">
+                            <i class="fas fa-phone"></i>
+                            Bog'lanish
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <div class="window-controls">
+                                <span class="control red"></span>
+                                <span class="control yellow"></span>
+                                <span class="control green"></span>
+                            </div>
+                            <span class="window-title">developer.js</span>
+                        </div>
+                        <div class="code-content">
+                            <div class="code-line">
+                                <span class="line-number">1</span>
+                                <span class="code-text"><span class="keyword">const</span> developer = {</span>
+                            </div>
+                            <div class="code-line">
+                                <span class="line-number">2</span>
+                                <span class="code-text">  <span class="property">name</span>: <span class="string">'Dosturchi'</span>,</span>
+                            </div>
+                            <div class="code-line">
+                                <span class="line-number">3</span>
+                                <span class="code-text">  <span class="property">skills</span>: [<span class="string">'React'</span>, <span class="string">'Node.js'</span>],</span>
+                            </div>
+                            <div class="code-line">
+                                <span class="line-number">4</span>
+                                <span class="code-text">  <span class="property">passion</span>: <span class="string">'coding'</span></span>
+                            </div>
+                            <div class="code-line">
+                                <span class="line-number">5</span>
+                                <span class="code-text">};</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating-elements">
+                        <div class="float-element" style="--delay: 0s"><i class="fab fa-react"></i></div>
+                        <div class="float-element" style="--delay: 1s"><i class="fab fa-node-js"></i></div>
+                        <div class="float-element" style="--delay: 2s"><i class="fab fa-python"></i></div>
+                        <div class="float-element" style="--delay: 0.5s"><i class="fas fa-database"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Men haqimda</h2>
+                <p class="section-subtitle">Mening hikoyam va IT sohasidagi yo'lim</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-info">
+                    <div class="info-card">
+                        <h3>Mening hikoyam</h3>
+                        <p>Men IT sohasida 3+ yillik tajribaga ega Full-Stack dasturchi. Zamonaviy web texnologiyalar yordamida foydalanuvchilar uchun qulay va samarali yechimlar yaratishga ixtisoslashganman.</p>
+                        
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-label">Loyihalar</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">30+</div>
+                                <div class="stat-label">Mijozlar</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">3+</div>
+                                <div class="stat-label">Yil tajriba</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">15+</div>
+                                <div class="stat-label">Texnologiyalar</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-section">
+                    <h3>Texnik ko'nikmalarim</h3>
+                    <div class="skills-container">
+                        <div class="skill-category">
+                            <h4>Frontend</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">React</span>
+                                <span class="skill-tag">Vue.js</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">TypeScript</span>
+                                <span class="skill-tag">HTML/CSS</span>
+                                <span class="skill-tag">Tailwind</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Backend</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Node.js</span>
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">Express</span>
+                                <span class="skill-tag">MongoDB</span>
+                                <span class="skill-tag">PostgreSQL</span>
+                                <span class="skill-tag">REST API</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Tools & Others</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Git</span>
+                                <span class="skill-tag">Docker</span>
+                                <span class="skill-tag">AWS</span>
+                                <span class="skill-tag">Figma</span>
+                                <span class="skill-tag">Linux</span>
+                                <span class="skill-tag">VS Code</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Xizmatlarim</h2>
+                <p class="section-subtitle">Men taklif etadigan professional xizmatlar</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Zamonaviy va responsive web saytlar yaratish. React, Vue.js va boshqa framework'lar bilan.</p>
+                    <ul class="service-features">
+                        <li>Responsive dizayn</li>
+                        <li>SEO optimizatsiya</li>
+                        <li>Tez yuklanish</li>
+                        <li>Modern UI/UX</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Development</h3>
+                    <p>React Native va Flutter yordamida cross-platform mobil ilovalar yaratish.</p>
+                    <ul class="service-features">
+                        <li>iOS va Android</li>
+                        <li>Native performance</li>
+                        <li>Offline qo'llab-quvvatlash</li>
+                        <li>Push notifications</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Backend Development</h3>
+                    <p>Kuchli va xavfsiz backend tizimlar, API'lar va ma'lumotlar bazasi.</p>
+                    <ul class="service-features">
+                        <li>RESTful API</li>
+                        <li>Database dizayn</li>
+                        <li>Authentication</li>
+                        <li>Cloud deployment</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Foydalanuvchi tajribasi va interfeys dizayn, prototiplash va testlash.</p>
+                    <ul class="service-features">
+                        <li>User research</li>
+                        <li>Wireframing</li>
+                        <li>Prototyping</li>
+                        <li>Design systems</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Mening ishlarim</h2>
+                <p class="section-subtitle">So'nggi loyihalardan tanlovlar</p>
+            </div>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">Hammasi</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <div class="project-preview">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h4>E-Commerce Platform</h4>
+                            <p>React, Node.js, MongoDB</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="portfolio-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="mobile">
+                    <div class="portfolio-image">
+                        <div class="project-preview">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h4>Task Manager App</h4>
+                            <p>React Native, Firebase</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="portfolio-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <div class="project-preview">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h4>Analytics Dashboard</h4>
+                            <p>Vue.js, Python, PostgreSQL</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="portfolio-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-image">
+                        <div class="project-preview">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h4>Brand Identity</h4>
+                            <p>Figma, Adobe Creative Suite</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="portfolio-link"><i class="fab fa-behance"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <div class="project-preview">
+                            <i class="fas fa-blog"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h4>Blog Platform</h4>
+                            <p>Next.js, Strapi, Tailwind</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="portfolio-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="mobile">
+                    <div class="portfolio-image">
+                        <div class="project-preview">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h4>Photo Editor App</h4>
+                            <p>Flutter, Dart</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="portfolio-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Bog'lanish</h2>
+                <p class="section-subtitle">Loyihangizni muhokama qilish uchun bog'laning</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email</h4>
+                        <p>developer@example.com</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4>Telefon</h4>
+                        <p>+998 90 123 45 67</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4>Joylashuv</h4>
+                        <p>Toshkent, O'zbekiston</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Ismingiz</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Mavzu</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Xabar</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Xabar yuborish
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Background Animation -->
+    <div class="bg-animation">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <script src="script_new.js"></script>
+</body>
+</html>
